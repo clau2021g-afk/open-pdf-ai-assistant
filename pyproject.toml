@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-pdf-ai-assistant"
+version = "0.1.0"
+description = "Build specialized AI assistants over your own PDF documents, with swappable LLM providers (OpenAI, Anthropic, Gemini) and swappable embedding backends."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Claudio" }
+]
+keywords = ["pdf", "rag", "llm", "ai-assistant", "openai", "anthropic", "gemini", "retrieval-augmented-generation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: General",
+]
+dependencies = [
+    "pypdf>=4.0.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.30.0"]
+anthropic = ["anthropic>=0.30.0"]
+gemini = ["google-genai>=0.3.0"]
+local = ["sentence-transformers>=2.6.0"]
+all = [
+    "openai>=1.30.0",
+    "anthropic>=0.30.0",
+    "google-genai>=0.3.0",
+    "sentence-transformers>=2.6.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/clau2021g-afk/open-pdf-ai-assistant"
+Issues = "https://github.com/clau2021g-afk/open-pdf-ai-assistant/issues"
+Repository = "https://github.com/clau2021g-afk/open-pdf-ai-assistant"
+
+[project.scripts]
+pdfai = "pdfai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
