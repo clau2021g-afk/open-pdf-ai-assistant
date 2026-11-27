@@ -7,7 +7,7 @@ name = "open-pdf-ai-assistant"
 version = "0.1.0"
 description = "Build specialized AI assistants over your own PDF documents, with swappable LLM providers (OpenAI, Anthropic, Gemini) and swappable embedding backends."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
     { name = "Claudio" }
@@ -18,7 +18,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",

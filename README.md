@@ -4,7 +4,7 @@ Build specialized AI assistants over your own PDF documents — contracts, manua
 
 [![Tests](https://github.com/clau2021g-afk/open-pdf-ai-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/clau2021g-afk/open-pdf-ai-assistant/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](pyproject.toml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
 ## Why this exists
 
